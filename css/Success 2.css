@@ -1,0 +1,111 @@
+/* Start Global Rules  */
+:root {
+    --main-color:#232742;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+.container {
+    padding-left: 15px;
+    padding-right: 15px;
+    margin:auto;
+}
+/* Large Screen  */
+@media (max-with:1199px) {
+    .container {
+        width: 1150px;
+    }
+}
+/* Medium Screen  */
+@media (max-with:991px) {
+    .container {
+        width: 950px;
+    }
+}
+/* Small Screen  */
+@media (max-with:767px) {
+    .container {
+        width: 750px;
+    }
+}
+/* End Global Rules  */
+.success {
+    height: 100vh;
+    background-color: var(--main-color);
+    position: relative;
+}
+.success .container{
+    background-color: white;
+    display: grid;
+    align-content: space-between;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 300px;
+    transform: translate(-50%,-50%);
+    padding: 45px;
+    border-radius: 20px;
+}
+
+.success .container img{
+    width: 55px;
+}
+.success .container h1 {
+    color: var(--main-color);
+    font-size: 40px;
+    margin-bottom: 0;
+}
+.success .container p {
+    color: var(--main-color);
+    font-size: 13px;
+}
+.success .container p span {
+    font-weight: bold;
+}
+.success .container a {
+    display: block;
+    background-color: var(--main-color);
+    color: white;
+    font-weight: bold;
+    font-size: 13px;
+    text-align: center;
+    text-decoration: none;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+.success .container a:hover {
+    background-image: linear-gradient(to right ,  #ff5476 25% ,#ff673e 70%,#ff673e 100%);
+}
+/* Media  */
+@media (max-width:767px) {
+    .success .container {
+        height: calc(100% - 30px);
+        width: calc(100% - 60px);
+        padding-top: 30px;
+        padding-bottom: 0;
+        padding-left: 30px;
+        padding-right: 30px;
+        border-radius: 0;
+        justify-content: space-between;
+    }
+    .success .container .box {
+        margin-top: 120px;
+        width: 100%;
+    }
+    .success .container .box p {
+        line-height: 1.8;
+        font-size: 15px;
+    }
+    .success .container a {
+        font-size: 15px;
+        margin-bottom: 40px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+}
